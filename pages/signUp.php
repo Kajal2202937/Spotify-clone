@@ -1,11 +1,11 @@
-<?php include ('server.php') ?>
+<?php include ('../server.php') ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sign up-Spotify</title>
-    <link rel="stylesheet" href="loginpagestyle.css">
+    <link rel="stylesheet" href="../assets/css/loginpagestyle.css">
     <link rel="icon" href="favicon.ico">
 </head>
 <body>
@@ -13,7 +13,7 @@
         <h2>
             Sign up to start listening
         </h2>
-        <form id="form" action="Sign up.php" method="post">
+        <form id="form" action="../pages/signUp.php" method="post">
             <?php include('error.php') ; ?>
             <div class="form-group">
                 <label for="">Username</label>

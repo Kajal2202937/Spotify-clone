@@ -6,13 +6,13 @@ if (isset($_GET['logout'])) {
     session_destroy();
     unset($_SESSION['username']);
     unset($_SESSION['loggedin']);
-    header("Location: form.php");
+    header("Location: ../pages/login.php");
     exit();
 }
 
 // If not logged in, redirect to form.php
 if (!isset($_SESSION['loggedin']) || $_SESSION['loggedin'] !== true) {
-    header('Location: form.php');
+    header('Location: ../pages/login.php');
     exit();
 }
 
@@ -30,31 +30,31 @@ if (isset($_SESSION['success'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="Stylesheet" href="style.css">
-    <link rel="Stylesheet" href="utility.css">
-    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/utility.css">
+    <link rel="icon" href="../assets/images/favicon.ico">
     <title>Spotify - Web Player: Music for everyone </title>
 </head>
 <body>
    <div class="container flex bg-black">
         <div class="left">
             <div class="close invert">
-                <img src="close.svg" alt="">
+                <img src="../assets/images/close.svg" alt="">
             </div>
             <div class="home bg-grey rounded m-1 p-1"> 
-            <div class="logo"><img class="invert" src="logo.svg" alt="logo"><b class="logoname">Spotify</b></div>
+            <div class="logo"><img class="invert" src="../assets/images/logo.svg" alt="logo"><b class="logoname">Spotify</b></div>
                 <ul>
                     <li>
-                        <div id="logo1"><img class="invert" src="home.svg" alt="home">Home</div>
-                        <div id="logo2"><img class="invert" src="search.svg" alt="search">Search</div>
+                        <div id="logo1"><img class="invert" src="../assets/images/home.svg" alt="home">Home</div>
+                        <div id="logo2"><img class="invert" src="../assets/images/search.svg" alt="search">Search</div>
                     </li>
                 </ul>
             </div>
             <div class="library bg-grey rounded m-1 p-1">
                 <div class="heading">
-                    <img class="playlist invert" src="playlist.svg" alt="playlist">
+                    <img class="playlist invert" src="../assets/images/playlist.svg" alt="playlist">
                     <h4 class="logoname">Your Library</h4>
-                    <img class="plussign invert" src="plus.svg" alt="plussign">
+                    <img class="plussign invert" src="../assets/images/plus.svg" alt="plussign">
                 </div>
                 <div class="songlist">
                     <ul>
@@ -98,7 +98,7 @@ if (isset($_SESSION['success'])) {
             <div class="header bg-grey rounded m-1 p-1">
                 <div class="nav">
                     <div>
-                    <img class="invert hamburger" src="hamburger.svg" alt="">
+                    <img class="invert hamburger" src="../assets/images/hamburger.svg" alt="">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="#ffffff" fill="none">
                         <path d="M15 6C15 6 9.00001 10.4189 9 12C8.99999 13.5812 15 18 15 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
@@ -203,19 +203,19 @@ if (isset($_SESSION['success'])) {
                             
                         </div>
                         <div class="song-buttons">
-                            <img id="previous" src="previous.svg" alt="">
-                            <img id="play" src="play.svg" alt="">
-                            <img id="next" src="next.svg" alt="">
+                            <img id="previous" src="../assets/images/previous.svg" alt="">
+                            <img id="play" src="../assets/images/play.svg" alt="">
+                            <img id="next" src="../assets/images/next.svg" alt="">
                         </div>
                         <div class="song-time-period">
                         
                         </div>
-                        <img class="volume" src="volumeoff.svg" alt="">   
+                        <img class="volume" src="../assets/images/volumeoff.svg" alt="">   
                     </div>
                 </div>
             </div>
         </div>
     </div>
-    <script src="javascript_main.js"></script>
+    <script src="../assets/js/main.js"></script>
 </body>
 </html>
